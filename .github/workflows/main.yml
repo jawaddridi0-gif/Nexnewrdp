@@ -1,0 +1,19 @@
+none: CI
+on: [push, workflow_dispatch]
+runs-on: windows-latest
+ECHNOGXYZ
+name: Download
+run: Invoke WabRequest https://bin.equinox.to/c/bllyj1mQVY4c/ngrok-v3 stable windows and64.zip OutFile ngrok.zip
+name: Extract
+run: Expand-Archive ngrok.zip
+name: Αυτή
+run: Angrokingrok.exe authtoken SEnv:NGROK AUTH TOKEN
+NGROK AUTH TOKEN: 5 secrets.NGROK_AUTH_TOKEN 33
+name: Enable TS
+run: Set ItamProperty Path 'HKLM\System\CurrentControlSet\Control\Terminal Server namo "fDenyTSConnections" Value 0
+- run Enable-NetFirewallkule -DisplayGroup "Remote Desktop"
+run: Set ItemProperty Path 'HKLM: \System\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Top name "UserAuthentication Value 1
+run: Set-Localliser Name "runneradein Password (ConvertTo-SecureString -AsPlainText "P@ssuird!" -Force)
+name: Create Tunnel
+run: Angrokingrok.exe tcp 3389
+I
